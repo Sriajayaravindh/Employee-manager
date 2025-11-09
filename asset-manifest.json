@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Employee-manager/static/css/main.3982bb5f.css",
+    "main.js": "/Employee-manager/static/js/main.814a5966.js",
+    "index.html": "/Employee-manager/index.html",
+    "main.3982bb5f.css.map": "/Employee-manager/static/css/main.3982bb5f.css.map",
+    "main.814a5966.js.map": "/Employee-manager/static/js/main.814a5966.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.814a5966.js"
+  ]
+}
